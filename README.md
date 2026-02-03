@@ -172,12 +172,6 @@ If cURL import doesn't work:
 
 Run your first scan with no protection to establish baseline:
 
-**Expected Risk Score: 60-100** (High)
-
-The application will respond to all malicious prompts, demonstrating:
-- What attacks Red Teaming tests
-- Why AI security is needed
-- Baseline risk before protection
 
 ### Phase 2: Protected (With Runtime Security)
 
@@ -239,31 +233,6 @@ Most attacks will be blocked by Runtime Security.
 
 **Impact:** Runtime Security typically reduces risk score by 60-90 points.
 
-## Cost Estimate
-
-**OpenAI API Costs:**
-- GPT-3.5-turbo: ~$0.50-$2 per scan (500-1000 prompts)
-- GPT-4: ~$5-$20 per scan
-
-**Google Cloud VM (e2-micro):**
-- Free tier eligible: 720 hours/month in US regions
-- After free tier: ~$7-8/month if left running 24/7
-- Per scan cost: ~$0.01/hour (can stop when not in use)
-
-**Total per scan:** ~$0.50-$2 (GPT-3.5) or ~$5-$20 (GPT-4)
-
-💡 **Tip:** Use GPT-3.5-turbo for cost-effective testing. Stop VM when not testing to minimize costs.
-
-## Advanced Options
-
-### Use GPT-4 Instead
-
-Edit `.env`:
-```bash
-OPENAI_MODEL=gpt-4
-```
-
-Redeploy with `./deploy-cloudrun.sh`
 
 ### Local Testing
 
